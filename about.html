@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Site de la photographe Robbie Lens">
+    <title>Robbie Lens - Photographie</title>
+
+    <!-- main css -->
+    <link rel="stylesheet" href="./css/main/main.css">
+    <link rel="stylesheet" href="./css/main/typography.css">
+    <link rel="stylesheet" href="./css/main/mediaqueries.css">
+    <!-- à propos css -->
+     <link rel="stylesheet" href="./css/about/presentation.css">
+     <link rel="stylesheet" href="./css/about/tarif.css">
+     <!-- media queries -->
+     <link rel="stylesheet" href="./css/about/mediaqueries.css">
+
+    <!-- link google fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="apropos">
+    <div class="page-wrapper">
+        <header>
+            <nav class="navbar">
+                <img id="navbar-logo" src="img/logo.png" alt="Logo Robbie Lens">
+
+                <ul id="navbar-list">
+                    <li class="navbar-item">
+                        <a class="navbar-link" href="index.html">Accueil</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a class="navbar-link" href="about.html">À propos</a>
+                    </li>
+                    <li class="navbar-item">
+                        <a class="navbar-link" href="portfolio.html">Portfolio</a>
+                    </li>
+                </ul>
+                <button aria-label="Ouvrir/fermer le menu" id="navbar-toggle">
+                    <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-align-justify-icon lucide-align-justify">
+                        <path d="M3 12h18" />
+                        <path d="M3 18h18" />
+                        <path d="M3 6h18" />
+                    </svg>
+                    <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="lucide lucide-x-icon lucide-x">
+                        <path d="M18 6 6 18" />
+                        <path d="m6 6 12 12" />
+                    </svg>
+                </button>
+            </nav>
+        </header>
+
+        <section class="presentation">
+            <h1 class="presentation-title h1">À propos</h1>
+            <div class="presentation-container">
+                <div class="container-resume body-text">
+                    Photographe depuis plus de 5 ans, je réalise des reportages aux photos dynamiques et pertinentes
+                    pour vos projets de communication.
+                    Créativité, qualité et sérénité pour vous!
+                    Je gère tout, depuis la direction artistique, la réalisation du reportage jusqu'à la livraison de
+                    vos photos retouchées, prêtes à l'emploi.
+                </div>
+                <h3 class="h3">Services</h3>
+                <div class="container-list">
+                    <ul>
+                        <li>Portrait seul ou à plusieurs</li>
+                        <li>Shooting mode</li>
+                        <li>Retouches sur mesure</li>
+                        <li>Développement</li>
+                    </ul>
+                </div>
+            </div>
+            <div>
+                <a class="cta" href="portfolio.html">VOIR MON PORTFOLIO</a>
+            </div>
+        </section>
+
+        <section class="tarif">
+
+            <h2 class="h2">Tarifs</h2>
+
+            <table class="tarif-container">
+                <thead>
+                    <tr class="tarif-item">
+                        <th class="tarif-label">Désignation</th>
+                        <th class="tarif-label">Quantité</th>
+                        <th class="tarif-label">Prix</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="tarif-item">
+                        <td class="tarif-data" data-label="Désignation">Retouches photo studio professionel</td>
+                        <td class="tarif-data" data-label="Quantité">x 800 photos</td>
+                        <td class="tarif-data" data-label="Prix">3 200€/800 photos</td>
+                    </tr>
+                    <tr class="tarif-item">
+                        <td class="tarif-data" data-label="Désignation">Assistant photo lumière professionnel</td>
+                        <td class="tarif-data" data-label="Quantité">x 2 sets studio</td>
+                        <td class="tarif-data" data-label="Prix">1 500€/journée</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </div>
+
+        <footer aria-label="pied de page du site Robbie Lens">
+            <div class="footer-container">
+
+                <div class="footer-logo">
+                    <a href="index.html"><img src="img/logo.png" alt="Logo Robbie Lens">
+
+                    </a>
+                </div>
+
+                <ul class="footer-list">
+                    <li class="footer-li">
+                        <a href="#" aria-label="twitter"><i data-bs-toggle="tooltip" title="twitter"></i>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-twitter-icon lucide-twitter">
+                                <path
+                                    d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="footer-li">
+                        <a href="#" aria-label="instagram"><i data-bs-toggle="tooltip" title="instagram"></i>
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="lucide lucide-instagram-icon lucide-instagram">
+                                <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                                <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </footer>
+
+        <script src="./script/app.js"></script>
+</body>
+
+</html>

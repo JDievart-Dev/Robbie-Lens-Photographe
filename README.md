@@ -1,2 +1,6 @@
 # Robbie-Lens-Photographe
-Site Open Classroom sur la photographe Robbie Lens
+Nom du projet : Robbie Lens Photographie
+Description : Site web de photographie mettant en avant les œuvres de Robbie Lens.
+Auteur : Robbie Lens
+Technologies : HTML, CSS, JavaScript
+Sections à inclure : Accueil, Portfolio, À propos, Contact
